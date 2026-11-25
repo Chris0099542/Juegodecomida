@@ -5,7 +5,7 @@ Videojuego educativo para promover la alimentación saludable entre niños y jó
 
 Show Image Show Image Show Image
 
-<!-- IMAGEN: captura del juego en acción --> <img src="d" alt="Captura de [FOODGAME] en el nivel 1" width="500"> </div>
+<!-- IMAGEN: captura del juego en acción --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Captura%20de%20pantalla%202026-11-23%20123126.png" alt="Captura de [FOODGAME] en el nivel 1" width="500"> </div>
 Tabla de contenidos
 ¿Qué es [FOODGAME]?
 Nuestra misión
@@ -50,12 +50,12 @@ Nivel	Velocidad	Reto
 3	Media	Hay menos tiempo para decidir qué atrapar
 4	Rápida	Esquivar la chatarra se vuelve difícil
 5	Máxima	El reto final: reflejos y buenas decisiones
-<div align="center"> <!-- IMAGEN: pantalla de selección de niveles --> <img src="docs/images/niveles.png" alt="Pantalla de selección de niveles" width="350"> </div>
+<div align="center"> <!-- IMAGEN: pantalla de selección de niveles --> <img src="WhatsApp Image 2026-11-25 at 9.27.28 AMwwwww.jpeg" alt="Pantalla de selección de niveles" width="350"> </div>
 
 Desde la pantalla Niveles puedes elegir cualquier nivel desbloqueado y ver las estrellas que ganaste en cada uno.
 
 Dificultad
-<div align="center"> <!-- IMAGEN: pantalla de dificultad --> <img src="docs/images/dificultad.png" alt="Pantalla de selección de dificultad" width="450"> </div>
+<div align="center"> <!-- IMAGEN: pantalla de dificultad --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/WhatsApp%20Image%202026-11-25%20at%209.27.28%20ww.jpeg" alt="Pantalla de selección de dificultad" width="450"> </div>
 
 Antes de jugar puedes elegir entre tres dificultades:
 
@@ -63,7 +63,7 @@ Fácil
 Normal
 Difícil
 Menús del juego
-<div align="center"> <!-- IMAGEN: menú principal --> <img src="docs/images/menu-principal.png" alt="Menú principal" width="400"> &nbsp;&nbsp; <!-- IMAGEN: menú de pausa --> <img src="docs/images/pausa.png" alt="Menú de pausa" width="400"> </div>
+<div align="center"> <!-- IMAGEN: menú principal --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/WhatsApp%20Image%202026-11-25%20at%209.27.28%20AM.jpeg" alt="Menú principal" width="400"> &nbsp;&nbsp; <!-- IMAGEN: menú de pausa --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/wwww.jpeg" alt="Menú de pausa" width="400"> </div>
 
 Menú principal
 
@@ -91,7 +91,7 @@ pymediainfo	Lectura de información de video y audio
 Cómo ejecutar el juego
 Clona el repositorio:
 bash
-git clone https://github.com/Isis-Segura/Juegodecomida.git
+git clone https://github.com/Chris0099542/Juegodecomida.git
 cd Juegodecomida
 Instala Pygame:
 bash
