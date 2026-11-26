@@ -118,7 +118,7 @@ Proyecto integrador, grupo 1-D.
 
 Nombre	GitHub
 Christopher Bernal	@Chris0099542
-Luis Gonzales	@lgonzalez88-sketch
+Luis Gonzalez	@lgonzalez88-sketch
 <div align="center">
 
 Gracias por jugar [FOODGAME]
@@ -126,3 +126,4 @@ Gracias por jugar [FOODGAME]
 Come sano, juega mejor.
 
 </div>
+
