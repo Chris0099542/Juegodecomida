@@ -5,7 +5,7 @@ Videojuego educativo para promover la alimentación saludable entre niños y jó
 
 Show Image Show Image Show Image
 
-<!-- IMAGEN: captura del juego en acción --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Captura%20de%20pantalla%202026-11-23%20123126.png" alt="Captura de [FOODGAME] en el nivel 1" width="500"> </div>
+<!-- IMAGEN: captura del juego en acción --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Fotos/Captura%20de%20pantalla%202026-11-23%20123126.png" width="500"> </div>
 Tabla de contenidos
 ¿Qué es [FOODGAME]?
 Nuestra misión
@@ -31,7 +31,7 @@ Hicimos este juego para promover la alimentación saludable entre niños y jóve
 Este proyecto apoya el Objetivo de Desarrollo Sostenible 3 de la ONU: Salud y Bienestar. Fue creado por estudiantes con la idea de que aprender a comer bien también puede ser divertido.
 
 Cómo se juega
-<div align="center"> <!-- IMAGEN: captura del juego en acción (puede ser la misma de arriba u otra) --> <img src="docs/images/gameplay.png" alt="Pantalla de juego" width="450"> </div>
+<div align="center"> <!-- IMAGEN: captura del juego en acción (puede ser la misma de arriba u otra) --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Fotos/Captura%20de%20pantalla%202026-11-23%20123126.png" width="450"> </div>
 Comida	Ejemplos	Efecto
 Sana	Brócoli	+ Puntos
 Chatarra	Hamburguesas, refrescos	− 1 Vida
@@ -50,12 +50,12 @@ Nivel	Velocidad	Reto
 3	Media	Hay menos tiempo para decidir qué atrapar
 4	Rápida	Esquivar la chatarra se vuelve difícil
 5	Máxima	El reto final: reflejos y buenas decisiones
-<div align="center"> <!-- IMAGEN: pantalla de selección de niveles --> <img src="WhatsApp Image 2026-11-25 at 9.27.28 AMwwwww.jpeg" alt="Pantalla de selección de niveles" width="350"> </div>
+<div align="center"> <!-- IMAGEN: pantalla de selección de niveles --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Fotos/WhatsApp%20Image%202026-11-25%20at%209.27.28%20AMwwwww.jpeg" width="350"> </div>
 
 Desde la pantalla Niveles puedes elegir cualquier nivel desbloqueado y ver las estrellas que ganaste en cada uno.
 
 Dificultad
-<div align="center"> <!-- IMAGEN: pantalla de dificultad --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/WhatsApp%20Image%202026-11-25%20at%209.27.28%20ww.jpeg" alt="Pantalla de selección de dificultad" width="450"> </div>
+<div align="center"> <!-- IMAGEN: pantalla de dificultad --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Fotos/WhatsApp%20Image%202026-11-25%20at%209.27.28%20ww.jpeg" alt="Pantalla de selección de dificultad" width="450"> </div>
 
 Antes de jugar puedes elegir entre tres dificultades:
 
@@ -63,7 +63,7 @@ Fácil
 Normal
 Difícil
 Menús del juego
-<div align="center"> <!-- IMAGEN: menú principal --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/WhatsApp%20Image%202026-11-25%20at%209.27.28%20AM.jpeg" alt="Menú principal" width="400"> &nbsp;&nbsp; <!-- IMAGEN: menú de pausa --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/wwww.jpeg" alt="Menú de pausa" width="400"> </div>
+<div align="center"> <!-- IMAGEN: menú principal --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Fotos/WhatsApp%20Image%202026-11-25%20at%209.27.28%20AM.jpeg" width="400"> &nbsp;&nbsp; <!-- IMAGEN: menú de pausa --> <img src="https://github.com/Chris0099542/Juegodecomida/blob/main/Fotos/wwww.jpeg" alt="Menú de pausa" width="400"> </div>
 
 Menú principal
 
